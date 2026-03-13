@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 export default function Home() {
@@ -11,7 +12,7 @@ export default function Home() {
             Capture, organize e acompanhe todas as suas aplicações de forma simples e eficiente.
           </p>
           <div className="flex flex-col items-center gap-4">
-            <button>Comece de graça</button>
+            <Button size="lg">Comece de graça</Button>
             <p>De graça para sempre, sem compromisso.</p>
           </div>
         </div>
